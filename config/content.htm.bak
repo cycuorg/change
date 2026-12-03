@@ -45,6 +45,7 @@
 
 
 
+
 <p>all: <a href="https://cycu.org/all">https://cycu.org/all</a> (包羅萬象)</p>
 <p>health: <a href="https://cycu.org/health">https://cycu.org/health</a> (健康)</p>
 <p>recipes: <a href="https://cycu.org/recipes">https://cycu.org/recipes</a> (食譜)</p>
@@ -56,6 +57,7 @@
 <p>art: <a href="https://cycu.org/art">https://cycu.org/art</a> (藝術)</p>
 <nav><strong>八宮總覽</strong></nav>
 <h2>卜卦</h2>
+
 
 
 
@@ -377,6 +379,7 @@ parts.append("<p style='font-size:13px;color:#666;'>警語：內容僅供參考�
 })();
 </script>
 <h3>人生智慧</h3>
+
 
 
 
@@ -778,6 +781,7 @@ parts.append("<p style='font-size:13px;color:#666;'>說明：內容僅供參考�
 })();
 </script>
 <h2>八宮分類</h2>
+
 
 
 
@@ -3392,6 +3396,7 @@ parts.append("<p style='font-size:13px;color:#666;'>說明：內容僅供參考�
 
 
 
+
 <h4>六十四卦 · 單字卦名＋注音</h4>
 <table>
 <thead>
@@ -4131,6 +4136,7 @@ parts.append("<p style='font-size:13px;color:#666;'>說明：內容僅供參考�
 
 
 
+
 <p>以下為《周易》各卦<strong>卦辭</strong>（經文）與簡明<strong>白話</strong>。僅列卦辭，不含六爻爻辭；白話為大意疏通，非逐字直譯。</p>
 <hr>
 <h4>上經</h4>
@@ -4284,6 +4290,7 @@ parts.append("<p style='font-size:13px;color:#666;'>說明：內容僅供參考�
 <li><strong>連卦辭</strong>：象是畫面，辭是斷語；兩者合看較完整。</li>
 </ol>
 <h2>上經爻辭</h2>
+
 
 
 
@@ -4621,6 +4628,7 @@ parts.append("<p style='font-size:13px;color:#666;'>說明：內容僅供參考�
 
 
 
+
 <h4>下經 · 六爻爻辭＋白話（31～64）</h4>
 <hr>
 <h4>31 咸</h4>
@@ -4897,6 +4905,7 @@ parts.append("<p style='font-size:13px;color:#666;'>說明：內容僅供參考�
 <hr>
 <p>至此，上下經六十四卦爻辭與白話已齊。若要整理成可下載的表格或只保留原文，可以再說。</p>
 <h2>京氏易傳</h2>
+
 
 
 
@@ -6233,6 +6242,7 @@ parts.append("<p style='font-size:13px;color:#666;'>說明：內容僅供參考�
 
 
 
+
 <p>[[乾]]</p>
 <p>[[111011]]</p>
 <p class="gua-status" id="gua_status"><br></p>
@@ -6365,6 +6375,7 @@ parts.append("<p style='font-size:13px;color:#666;'>說明：內容僅供參考�
 })();
 </script>
 <h2>Prog</h2>
+
 
 
 
@@ -6668,6 +6679,7 @@ sys.stderr = JsWriter()
 // ]]></script>
 </p>
 <h1>乾金</h1>
+
 
 
 
@@ -7749,9 +7761,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>本宮 · 乾為天</h3>
+
 
 
 
@@ -7974,6 +7988,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 44 卦） · <a href="../gua/44_姤.html">詳頁</a> · 標記 [[ 姤 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -8150,9 +8165,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>二世 · 天山遯</h3>
+
 
 
 
@@ -8375,6 +8392,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 12 卦） · <a href="../gua/12_否.html">詳頁</a> · 標記 [[ 否 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -8551,9 +8569,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>四世 · 風地觀</h3>
+
 
 
 
@@ -8776,6 +8796,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 23 卦） · <a href="../gua/23_剝.html">詳頁</a> · 標記 [[ 剝 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -8952,9 +8973,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>游魂 · 火地晉</h3>
+
 
 
 
@@ -9177,6 +9200,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 14 卦） · <a href="../gua/14_大有.html">詳頁</a> · 標記 [[ 大有 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -9307,6 +9331,7 @@ sys.stderr = JsWriter()
 })();
 // ]]></script>
 <h1>震木</h1>
+
 
 
 
@@ -9806,9 +9831,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>本宮 · 震為雷</h3>
+
 
 
 
@@ -10031,6 +10058,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 16 卦） · <a href="../gua/16_豫.html">詳頁</a> · 標記 [[ 豫 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -10207,9 +10235,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>二世 · 雷水解</h3>
+
 
 
 
@@ -10432,6 +10462,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 32 卦） · <a href="../gua/32_恆.html">詳頁</a> · 標記 [[ 恆 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -10562,6 +10593,7 @@ sys.stderr = JsWriter()
 })();
 // ]]></script>
 <h2>四世與五世-1</h2>
+
 
 
 
@@ -10785,6 +10817,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 46 卦） · <a href="../gua/46_升.html">詳頁</a> · 標記 [[ 升 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -10915,6 +10948,7 @@ sys.stderr = JsWriter()
 })();
 // ]]></script>
 <h3>五世 · 水風井</h3>
+
 
 
 
@@ -11137,9 +11171,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>游魂 · 澤風大過</h3>
+
 
 
 
@@ -11362,6 +11398,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 17 卦） · <a href="../gua/17_隨.html">詳頁</a> · 標記 [[ 隨 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -11492,6 +11529,7 @@ sys.stderr = JsWriter()
 })();
 // ]]></script>
 <h1>坎水</h1>
+
 
 
 
@@ -12030,9 +12068,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>本宮 · 坎為水</h3>
+
 
 
 
@@ -12255,6 +12295,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 60 卦） · <a href="../gua/60_節.html">詳頁</a> · 標記 [[ 節 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -12431,9 +12472,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>二世 · 水雷屯</h3>
+
 
 
 
@@ -13322,6 +13365,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 63 卦） · <a href="../gua/63_既濟.html">詳頁</a> · 標記 [[ 既濟 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -13498,9 +13542,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>四世 · 澤火革</h3>
+
 
 
 
@@ -13723,6 +13769,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 55 卦） · <a href="../gua/55_豐.html">詳頁</a> · 標記 [[ 豐 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -13899,9 +13946,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>游魂 · 地火明夷</h3>
+
 
 
 
@@ -14082,8 +14131,6 @@ sys.stderr = JsWriter()
 <hr>
 <p>第七卦含意:<br></p>
 <h4>第七卦：地水師（䷆）——領導、組織、紀律、責任與群體行動</h4>
-<p><a href="https://images.openai.com/static-rsc-4/ZFPvwKDNYTXQQneV-Ca8iWmKYR1ruXsKpNs1P5aIQgMnvS52r_QQbObvw8Vy7KMNFMS_qqrnapTxbhKkaG29XnHao-HvvH2Ra7qfrPQmFxzAjAUJxGMRq3UY7ET2c0ip7zfXwF9PurqoTPO5rxUdsxLKAGBd9EiCurgTCiFhACA?purpose=inline">初見秦 (First Audience with Qin) - Hanfeizi Chapter 1 | Warring States</a></p>
-<p><a href="https://warringstates.day/library/hanfeizi/01-chu-jian-qin?utm_source=chatgpt.com">warringstates.day</a></p>
 <p>第七卦是 地水師，上卦為坤（地），下卦為坎（水）。</p>
 <p>「師」讀作 ㄕ（shī），古代主要指軍隊、軍旅，也引申為群體、組織、領導與集體行動。</p>
 <p>這一卦探討的是：當個人面對的問題已經超出自身能力，需要集合眾人力量時，應該如何建立組織、選擇領導者、制定紀律、分配責任，以及避免群體行動失去方向。</p>
@@ -14161,8 +14208,6 @@ sys.stderr = JsWriter()
 <li>坤為地：代表包容、承載、順從、群眾與穩定。</li>
 <li>坎為水：代表險阻、智慧、流動與潛在危機。</li>
 </ul>
-<p><a href="https://images.openai.com/static-rsc-4/A9KaePtsrxduUEq1cMnMhV76cOLxgdU9d4RBtgzWkUPS6kOHh9J3PIa8IoTIGbCKUVQ7owh-mAaqZ925X1JG1UEJm_CL4ZYdDEWg2DFv_jPYIT8yjayzWbUXIciOOtoPh_C-w8LWMOtNLdjP8J7l-rRuiyKitGRmA8yfNKufbFw?purpose=inline">石景瑞-树杪百重泉-鉴证备案-雅昌艺术网——艺术品门户网站</a></p>
-<p><a href="https://beian.artron.net/works/726201?utm_source=chatgpt.com">beian.artron.net</a></p>
 <h4>1. 地中有水</h4>
 <p>《象傳》說：</p>
 <blockquote>
@@ -14342,22 +14387,16 @@ sys.stderr = JsWriter()
 <p>這就是師卦所強調的組織智慧。</p>
 <h4>六、六爻逐爻解釋：從組織建立到領導成果的六個階段</h4>
 <p>師卦六爻由下而上，描繪群體行動從開始、組織、領導、承擔風險，到最後評估成果的完整過程。</p>
-<p><a href="https://images.openai.com/static-rsc-4/ogHWR89NXZvi3Ok3QtocvOe_WcaDjgPXZqAzp1UHYaWcOwxGdXbkiu_xxgkRLK3xAxJC-CpsSgaoeDgbEtwGyGJBv_FsAQ4hFEHda89K4kerCSiduamhpK4LVnPPGe8lAAADUWZIo2OTNE6EGMnrb8ndEFUyGAxXmIV8uIL8QlI?purpose=inline">三軍未動，罵戰先行——《為袁紹檄豫州文》 - 每日頭條</a></p>
 <p>初六：師出以律，否臧凶。</p>
 <p>行動開始必須有紀律與規範，否則組織容易混亂，最後凶險。</p>
-<p><a href="https://images.openai.com/static-rsc-4/ewdemyveNt-IKVy62v_MZCQJgAe8hj7b4J0yRBylGQ63-c48hgCrppkr0svOB5u5qjkVWilGxFEGBWNcTR-rD6fRTVIY3zRslNWFqnOoqvBjaCJC6V9eFh-TrjppkHh_TpqP-QeDxNlB0Vzb7PSX96umkWWtB4gpP8stOPGQaNc?purpose=inline">Chat with Sun Tzu - AI Character | Voice &amp; Image Support</a></p>
 <p>九二：在師中吉，无咎，王三錫命。</p>
 <p>領導者居於組織核心，得到信任與授權，能夠穩定帶領群體。</p>
-<p><a href="https://images.openai.com/static-rsc-4/zMkRZHQT8EALDIFbeAluO_1XPQDRRr4j2lNbMfmkvW3zpQ-3WvxURCV9Oqa4_XF0wpc4CwSOFhuZoopm_COly2XSmAG1d_DuPKu1SkqbVuIV0rofJiIP3LG7BFHKcQwYz2_r9yu1__u3W8kQhXgiKdhicrhHpqyS_Ngq3cFk13w?purpose=inline">Han Xin’s Muster — Awakening Your Self‑Value: How knowing your “troops” (inner strengths) transforms your sense of worth.</a></p>
 <p>六三：師或輿尸，凶。</p>
 <p>如果領導不當、指揮混亂，群體可能付出重大代價，甚至造成傷亡。</p>
-<p><a href="https://images.openai.com/static-rsc-4/uRtInD0imSxz63SUdXXOwhIEfbHqAv-6XWjAXvU1046KyIiQbjcCyr94hZvFibt82gtNGd6v2CXehUOHTpXIS5Nr6y25KiLoYLGD3Ggts0yrXkkcJh5pRF1cIMX-w2PiE2p7rqjOQfaqLRQ_ghffppRiyi9GcY88joGGq4bWBLM?purpose=inline">AI Generated Disciplinedformation Photos and Artwork | Deep Dream Generator</a></p>
 <p>六四：師左次，无咎。</p>
 <p>當局勢不利時，選擇適當位置暫時駐紮或退守，避免不必要的損失。</p>
-<p><a href="https://images.openai.com/static-rsc-4/jyW3aJaL_C503ADUJOvbWIqrklFMIrQtTzlBhYLW-1TLdcviMYvGzfnK0lFtlAXdQ71tlH4Mlcwq5F4vaSKCgeARHDFfLK6b1yh25wohVRVEX6b1-xjLsI582BXaPua5a3QRetWT-Nv0NZAUzPiKBBljvJgfJHGemud-4OcdDEM?purpose=inline">교사음일(驕奢淫逸)</a></p>
 <p>六五：田有禽，利執言，无咎。長子帥師，弟子輿尸，貞凶。</p>
 <p>面對問題要有明確理由與正當目標，並由有能力的人負責指揮，避免多頭領導。</p>
-<p><a href="https://images.openai.com/static-rsc-4/xPZiiguxoUsi7m6vAm77IKSFCUVMTKSoKAakMNf-0AjYXACxNGCHa4LyaLKpKbiuk_EpV8JjAP-dsXlvlBI6qaXr-bUe7S5o1JeRgbJ8wkSyuCSEemLqThQ4PePr5xb5AOhk5MGfkLh6mUnAepy_H_F7_y0U7kCZ6GUgJNu9Xhs?purpose=inline">徐扬平定金川战图册之郊劳将士 - 故宫博物院</a></p>
 <p>上六：大君有命，開國承家，小人勿用。</p>
 <p>事情完成後，應公平分配成果與責任，選用真正有德行與能力的人。</p>
 <h4>1. 初六：師出以律，否臧凶。</h4>
@@ -14882,6 +14921,7 @@ sys.stderr = JsWriter()
 </blockquote>
 <p>師卦教我們如何建立組織，比卦則進一步探討：當一群人聚集之後，如何建立彼此信任、互相支持的關係，以及如何選擇值得長期合作的人。</p>
 <p>這也將從「如何領導一群人」，進一步轉向「如何與人建立良好的關係」。</p>
+<p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>
 (function () {
@@ -15010,7 +15050,9 @@ sys.stderr = JsWriter()
   }
 })();
 </script>
+</p>
 <h1>艮土</h1>
+
 
 
 
@@ -15576,9 +15618,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>本宮 · 艮為山</h3>
+
 
 
 
@@ -15801,6 +15845,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 22 卦） · <a href="../gua/22_賁.html">詳頁</a> · 標記 [[ 賁 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -15977,9 +16022,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>二世 · 山天大畜</h3>
+
 
 
 
@@ -16202,6 +16249,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 41 卦） · <a href="../gua/41_損.html">詳頁</a> · 標記 [[ 損 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -16378,9 +16426,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>四世 · 火澤睽</h3>
+
 
 
 
@@ -16603,6 +16653,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 10 卦） · <a href="../gua/10_履.html">詳頁</a> · 標記 [[ 履 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -16779,9 +16830,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>游魂 · 風澤中孚</h3>
+
 
 
 
@@ -17003,6 +17056,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 53 卦） · <a href="../gua/53_漸.html">詳頁</a> · 標記 [[ 漸 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -17133,6 +17187,7 @@ sys.stderr = JsWriter()
 })();
 // ]]></script>
 <h1>坤土</h1>
+
 
 
 
@@ -18306,9 +18361,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>本宮 · 坤為地</h3>
+
 
 
 
@@ -18531,6 +18588,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 24 卦） · <a href="../gua/24_復.html">詳頁</a> · 標記 [[ 復 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -18707,9 +18765,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>二世 · 地澤臨</h3>
+
 
 
 
@@ -18932,6 +18992,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 11 卦） · <a href="../gua/11_泰.html">詳頁</a> · 標記 [[ 泰 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -19108,9 +19169,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>四世 · 雷天大壯</h3>
+
 
 
 
@@ -19333,6 +19396,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 43 卦） · <a href="../gua/43_夬.html">詳頁</a> · 標記 [[ 夬 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -19509,9 +19573,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>游魂 · 水天需</h3>
+
 
 
 <p>（文王第 5 卦） · <a href="../gua/05_需.html">詳頁</a> · 標記 [[ 需 ]]</p>
@@ -20308,6 +20374,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 8 卦） · <a href="../gua/08_比.html">詳頁</a> · 標記 [[ 比 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -20438,6 +20505,7 @@ sys.stderr = JsWriter()
 })();
 // ]]></script>
 <h1>巽木</h1>
+
 
 
 
@@ -21027,9 +21095,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>本宮 · 巽為風</h3>
+
 
 
 
@@ -21252,6 +21322,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 9 卦） · <a href="../gua/09_小畜.html">詳頁</a> · 標記 [[ 小畜 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -21428,9 +21499,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>二世 · 風火家人</h3>
+
 
 
 
@@ -21653,6 +21726,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 42 卦） · <a href="../gua/42_益.html">詳頁</a> · 標記 [[ 益 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -21829,9 +21903,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>四世 · 天雷無妄</h3>
+
 
 
 
@@ -22054,6 +22130,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 21 卦） · <a href="../gua/21_噬嗑.html">詳頁</a> · 標記 [[ 噬嗑 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -22230,9 +22307,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>游魂 · 山雷頤</h3>
+
 
 
 
@@ -22455,6 +22534,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 18 卦） · <a href="../gua/18_蠱.html">詳頁</a> · 標記 [[ 蠱 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -22585,6 +22665,7 @@ sys.stderr = JsWriter()
 })();
 // ]]></script>
 <h1>離火</h1>
+
 
 
 
@@ -23075,9 +23156,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>本宮 · 離為火</h3>
+
 
 
 
@@ -23300,6 +23383,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 56 卦） · <a href="../gua/56_旅.html">詳頁</a> · 標記 [[ 旅 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -23476,9 +23560,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>二世 · 火風鼎</h3>
+
 
 
 
@@ -23701,6 +23787,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 64 卦） · <a href="../gua/64_未濟.html">詳頁</a> · 標記 [[ 未濟 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -23877,9 +23964,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>四世 · 山水蒙</h3>
+
 
 
 
@@ -24530,6 +24619,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 59 卦） · <a href="../gua/59_渙.html">詳頁</a> · 標記 [[ 渙 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -24706,9 +24796,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>游魂 · 天水訟</h3>
+
 
 <p>（文王第 6 卦） · <a href="../gua/06_訟.html">詳頁</a> · 標記 [[ 訟 ]]</p>
 <hr>
@@ -25569,6 +25661,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 13 卦） · <a href="../gua/13_同人.html">詳頁</a> · 標記 [[ 同人 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -25699,6 +25792,7 @@ sys.stderr = JsWriter()
 })();
 // ]]></script>
 <h1>兌金</h1>
+
 
 
 
@@ -26212,9 +26306,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>本宮 · 兌為澤</h3>
+
 
 
 
@@ -26437,6 +26533,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 47 卦） · <a href="../gua/47_困.html">詳頁</a> · 標記 [[ 困 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -26613,9 +26710,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>二世 · 澤地萃</h3>
+
 
 
 
@@ -26838,6 +26937,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 31 卦） · <a href="../gua/31_咸.html">詳頁</a> · 標記 [[ 咸 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -27014,9 +27114,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>四世 · 水山蹇</h3>
+
 
 
 
@@ -27239,6 +27341,7 @@ sys.stderr = JsWriter()
 
 
 
+
 <p>（文王第 15 卦） · <a href="../gua/15_謙.html">詳頁</a> · 標記 [[ 謙 ]]</p>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.0/full/pyodide.js"></script>
 <script>// <![CDATA[
@@ -27415,9 +27518,11 @@ sys.stderr = JsWriter()
 
 
 
+
 <ul class="plain">
 <li>
 <h3>游魂 · 雷山小過</h3>
+
 
 
 
@@ -27594,6 +27699,7 @@ sys.stderr = JsWriter()
 })();
 // ]]></script>
 <h3>歸魂 · 雷澤歸妹</h3>
+
 
 
 
